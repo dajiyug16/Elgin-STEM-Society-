@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<!-- saved from url=(0304)https://preview-%2Delgin-spark-link.base44.app/?hide_badge=true&base44_data_env=prod&server_url=https%3A%2F%2Fpreview-%2Delgin-spark-link.base44.app&functions_version=preview&_b44_commit=4c27c36c4be1b1507c975d9c1e5589c81a7f4daf&previewFE_version=1&previewFE_build=3618ca84f370eb3d075402dcd548573ef096ad99 -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="https://media.base44.com/images/public/6ae840d3f287bdba4a7104e1/a14b9f600_generated_17eb0b65.png">
+    <title>Elgin STEM Society — Where curiosity becomes motion.</title>
+    <meta name="description" content="The Elgin STEM Society is a student-run community for curious minds — free, peer-led STEM sessions online, open to 6th through 12th grade anywhere.">
+    <meta property="og:title" content="Elgin STEM Society — Where curiosity becomes motion.">
+    <meta property="og:description" content="Free, hands-on, peer-led STEM sessions online. Open to 6th through 12th grade, anywhere. Anyone can join at any time.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./css2" rel="stylesheet">
+    <script type="module" crossorigin="" src="./index-tM4B_3Z6.js"></script>
+    <link rel="stylesheet" crossorigin="" href="./index-BUkXYdvB.css">
+    <script type="module">
+if (window.self === window.top) {
+  let lastPath = "";
+  // The visitor's analytics_storage choice from window.__b44Consent; null until one is known.
+  let consentGranted = null;
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  // Same rules as @base44/sdk analytics. Read on every send: the server sets the meta.
+  function analyticsMode() {
+    const meta = document.querySelector('meta[name="base44-analytics"]');
+    return meta ? meta.getAttribute("content") : null;
+  }
+  function deniedBefore() {
+    try {
+      return window.localStorage.getItem("base44_analytics_denied") === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+  function mayTrack() {
+    const mode = analyticsMode();
+    if (mode === "off") return false;
+    if (mode === "consent") return consentGranted === true;
+    if (mode === "on") return consentGranted === null ? !deniedBefore() : consentGranted;
+    return true;
+  }
+  function trackPageView() {
+    if (!mayTrack()) return;
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "6ae840d3f287bdba4a7104e1";
+    if (!appId) return;
+    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  // A module script runs after the head's classic scripts, so the listener exists by now.
+  // Without it, "consent" never sends and "on" relies on the saved Decline only.
+  try {
+    if (window.__b44Consent) {
+      window.__b44Consent.on(
+        "analytics_storage",
+        function () {
+          consentGranted = true;
+          trackPageView();
+        },
+        function () {
+          consentGranted = false;
+          // A later grant sends the page the visitor is on, even one they saw before.
+          lastPath = "";
+        }
+      );
+    }
+  } catch (e) {}
+  trackPageView();
+}
+</script>
+  <script>
+    (function() {
+        var buffer = window.__base44_preview_native_failures;
+        if (!buffer || buffer.version !== 1 || !Array.isArray(buffer.entries)) {
+            buffer = { version: 1, entries: [], listenersInstalled: false };
+            window.__base44_preview_native_failures = buffer;
+        }
+        if (buffer.listenersInstalled) return;
+        function value(object, key) {
+            return object && typeof object[key] === 'string' ? object[key] : '';
+        }
+        function append(message) {
+            if (!message) return;
+            var normalizedMessage = String(message).slice(0, 5000);
+            for (var index = buffer.entries.length - 1; index >= 0; index--) {
+                var existing = buffer.entries[index];
+                if (existing && existing.level === 'error' && existing.message === normalizedMessage) {
+                    buffer.entries.splice(index, 1);
+                }
+            }
+            buffer.entries.push({
+                level: 'error',
+                message: normalizedMessage,
+                timestamp: Date.now()
+            });
+            if (buffer.entries.length > 100) {
+                buffer.entries.splice(0, buffer.entries.length - 100);
+            }
+        }
+        buffer.append = append;
+        function handleError(event) {
+            var target = event && event.target;
+            var tagName = value(target, 'tagName').toLowerCase() || 'window';
+            var isModule = tagName === 'script' && value(target, 'type').toLowerCase() === 'module';
+            var resourceType = isModule ? 'module' : tagName;
+            var url = value(target, 'src') || value(target, 'href') || value(event, 'filename');
+            var detail = value(event, 'message') || value(event && event.error, 'message');
+            var prefix = tagName === 'window' ? 'Native browser error' : 'Failed to load ' + resourceType;
+            append(prefix + (url ? ' ' + url : '') + (detail ? ': ' + detail : ''));
+        }
+        function rejectionReason(reason) {
+            if (typeof reason === 'string') return reason;
+            var message = value(reason, 'message');
+            if (message) return message;
+            try { return JSON.stringify(reason) || String(reason); }
+            catch (e) { return String(reason); }
+        }
+        function handleRejection(event) {
+            append('Unhandled promise rejection: ' + rejectionReason(event && event.reason));
+        }
+        function handleCspViolation(event) {
+            var blockedUri = value(event, 'blockedURI') || 'resource';
+            var directive = value(event, 'violatedDirective');
+            append('Content Security Policy blocked ' + blockedUri + (directive ? ' (' + directive + ')' : ''));
+        }
+        function overlayText(root, selector) {
+            var element = root && root.querySelector(selector);
+            return value(element, 'textContent').trim();
+        }
+        function captureViteOverlay(overlay) {
+            var root = overlay && overlay.shadowRoot;
+            var message = overlayText(root, '.message-body');
+            if (!message) return;
+            var plugin = overlayText(root, '.plugin');
+            var details = ['Vite build error: ' + (plugin ? plugin + ' ' : '') + message];
+            var file = overlayText(root, '.file');
+            var frame = overlayText(root, '.frame');
+            var stack = overlayText(root, '.stack');
+            if (file) details.push('File: ' + file);
+            if (frame) details.push(frame);
+            if (stack) details.push(stack);
+            append(details.join(String.fromCharCode(10)));
+        }
+        function captureViteOverlays(node) {
+            if (!node || node.nodeType !== 1) return;
+            if (node.matches && node.matches('vite-error-overlay')) captureViteOverlay(node);
+            if (!node.querySelectorAll) return;
+            var overlays = node.querySelectorAll('vite-error-overlay');
+            for (var index = 0; index < overlays.length; index++) captureViteOverlay(overlays[index]);
+        }
+        window.addEventListener('error', handleError, true);
+        window.addEventListener('unhandledrejection', handleRejection);
+        window.addEventListener('securitypolicyviolation', handleCspViolation);
+        if (typeof MutationObserver !== 'undefined' && document.documentElement) {
+            captureViteOverlays(document.documentElement);
+            new MutationObserver(function(records) {
+                for (var recordIndex = 0; recordIndex < records.length; recordIndex++) {
+                    var nodes = records[recordIndex].addedNodes;
+                    for (var nodeIndex = 0; nodeIndex < nodes.length; nodeIndex++) {
+                        captureViteOverlays(nodes[nodeIndex]);
+                    }
+                }
+            }).observe(document.documentElement, { childList: true, subtree: true });
+        }
+        buffer.listenersInstalled = true;
+    })();
+    </script><script data-preview-data-env-pin="true">
+    (function() {
+        var KEY = 'base44_data_env';
+        var APP_API_PATH = "/api/apps/6ae840d3f287bdba4a7104e1/";
+        var STORAGE_KEY = KEY + ':' + APP_API_PATH;
+        var API_ORIGINS = ["https://app.base44.com", "https://base44.app"].map(function(u) { return new URL(u).origin; });
+        var REQUEST_INIT_KEYS = [
+            'method', 'headers', 'credentials', 'mode', 'cache', 'redirect',
+            'referrer', 'referrerPolicy', 'integrity', 'keepalive', 'signal', 'priority',
+        ];
+        var env = new URLSearchParams(window.location.search).get(KEY);
+        try {
+            if (env === 'dev' || env === 'prod') sessionStorage.setItem(STORAGE_KEY, env);
+            else env = sessionStorage.getItem(STORAGE_KEY);
+        } catch (e) {}
+        if (env !== 'dev' && env !== 'prod') return;
+        function pin(url) {
+            try {
+                var u = new URL(url, window.location.href);
+                var sameOrigin = u.origin === window.location.origin;
+                if (!sameOrigin && API_ORIGINS.indexOf(u.origin) === -1) return url;
+                // The app's own server routes and TanStack server functions build
+                // their SDK client from this request, so they need the selection too.
+                var appServerPath = sameOrigin && (
+                    u.pathname.startsWith('/api/') || u.pathname.startsWith('/_serverFn/')
+                );
+                if (!appServerPath && !u.pathname.startsWith(APP_API_PATH)) return url;
+                // Privileged function/agent routes trust this app's Preview host,
+                // not a dev parameter sent to the generic SDK API origin.
+                if (u.origin !== window.location.origin && (
+                    u.pathname.startsWith(APP_API_PATH + 'functions/') ||
+                    u.pathname.startsWith(APP_API_PATH + 'agents/')
+                )) {
+                    u = new URL(u.pathname + u.search + u.hash, window.location.origin);
+                }
+                u.searchParams.set(KEY, env);
+                return u.toString();
+            } catch (e) { return url; }
+        }
+        var origFetch = window.fetch;
+        window.fetch = function(input, init) {
+            if (typeof input === 'string' || input instanceof URL) {
+                return origFetch.call(this, pin(String(input)), init);
+            }
+            if (!input || !input.url) return origFetch.call(this, input, init);
+            var pinned = pin(input.url);
+            if (pinned === input.url) return origFetch.call(this, input, init);
+            try {
+                input = new Request(input, init);
+                if (!input.keepalive || !input.body) {
+                    return origFetch.call(this, new Request(pinned, input));
+                }
+                // RequestInit exposes an existing body as a stream, which Fetch
+                // forbids with keepalive. Buffer only that case, after init overrides.
+                var self = this;
+                return input.blob().then(function(body) {
+                    var rebuilt = { body: body };
+                    REQUEST_INIT_KEYS.forEach(function(key) {
+                        if (input[key] !== undefined) rebuilt[key] = input[key];
+                    });
+                    return origFetch.call(self, new Request(pinned, rebuilt));
+                });
+            } catch (error) { return Promise.reject(error); }
+        };
+        var origOpen = XMLHttpRequest.prototype.open;
+        XMLHttpRequest.prototype.open = function(method, url) {
+            arguments[1] = pin(String(url));
+            return origOpen.apply(this, arguments);
+        };
+        // The realtime socket picks its entity events' environment at the handshake.
+        var OrigWebSocket = window.WebSocket;
+        if (!OrigWebSocket) return;
+        var API_HOSTS = API_ORIGINS.map(function(o) { return new URL(o).host; });
+        function PinnedWebSocket(url, protocols) {
+            try {
+                var u = new URL(url, window.location.href);
+                var appHost = u.host === window.location.host || API_HOSTS.indexOf(u.host) !== -1;
+                if (appHost && u.pathname.startsWith('/ws-user-apps/')) {
+                    u.searchParams.set(KEY, env);
+                    url = u.toString();
+                }
+            } catch (e) {}
+            return new OrigWebSocket(url, protocols);
+        }
+        PinnedWebSocket.prototype = OrigWebSocket.prototype;
+        ['CONNECTING', 'OPEN', 'CLOSING', 'CLOSED'].forEach(function(k) { PinnedWebSocket[k] = OrigWebSocket[k]; });
+        window.WebSocket = PinnedWebSocket;
+    })();
+    </script><script defer="" data-preview-inject="true" data-parent-origins="https://app.base44.com https://superagent.base44.com" data-app-id="6ae840d3f287bdba4a7104e1" data-preview-type="latest_preview" data-rum-app-id="db50c921-10c3-4f12-bccb-950fa174b708" data-rum-client-token="pubfe8a4f2972b412b4556fd67e77f82cb4" data-dd-site="datadoghq.com" src="./builder-bridge.js"></script><script>
+    (function() {
+        var IGNORE = { SCRIPT: 1, STYLE: 1, LINK: 1, META: 1, NOSCRIPT: 1, TEMPLATE: 1 };
+        const fire = () => window.parent.postMessage({ type: 'IFRAME_CONTENT_READY' }, '*');
+        function check() {
+            var body = document.body;
+            if (!body) return false;
+            for (var idx = 0; idx < body.children.length; idx++) {
+                if (!IGNORE[body.children[idx].tagName]) return true;
+            }
+            return false;
+        }
+        function start() {
+            if (check()) { fire(); return; }
+            var observer = new MutationObserver(function() {
+                if (check()) { fire(); observer.disconnect(); }
+            });
+            observer.observe(document.documentElement, { childList: true, subtree: true });
+        }
+        if (document.body) { start(); }
+        else { document.addEventListener('DOMContentLoaded', start, { once: true }); }
+    })();
+    </script><script>
+    (function() {
+        if (window.self === window.top) return;
+        var APP_ID = "6ae840d3f287bdba4a7104e1";
+        var PREVIEW_TYPE = "latest_preview";
+        var on404 = false;
+        var booted = false;
+        function detect() { return !!document.querySelector('[data-source-location^="PageNotFound:"]'); }
+        function payload() { return { app_id: APP_ID, preview_type: PREVIEW_TYPE, url_path: window.location.pathname }; }
+        function tick() {
+            var now = detect();
+            if (now && !on404) {
+                on404 = true;
+                window.parent.postMessage({ type: 'PREVIEW_PAGE_NOT_FOUND', payload: payload() }, '*');
+            } else if (!now && (on404 || !booted)) {
+                // On first tick of a fresh document, emit a cleared signal even when
+                // not currently on a 404 — the parent may have latched is404=true from
+                // a previous document at the same URL (e.g. after an iframe reload).
+                on404 = false;
+                window.parent.postMessage({ type: 'PREVIEW_PAGE_NOT_FOUND_CLEARED', payload: payload() }, '*');
+            }
+            booted = true;
+        }
+        function start() {
+            tick();
+            new MutationObserver(tick).observe(document.body, { childList: true, subtree: true });
+        }
+        if (document.body) { start(); }
+        else { document.addEventListener('DOMContentLoaded', start, { once: true }); }
+    })();
+    </script><script>
+    (function() {
+        if (window.self === window.top) return;
+        var HEADINGS = ["Your app will appear here", "Your app starts here"];
+        var shown = false;
+        var booted = false;
+        var documentId = Math.random().toString(36).slice(2);
+        function detect() {
+            var hs = document.getElementsByTagName('h1');
+            for (var i = 0; i < hs.length; i++) {
+                if (HEADINGS.indexOf((hs[i].textContent || '').trim()) !== -1) return true;
+            }
+            return false;
+        }
+        function payload() { return { app_id: "6ae840d3f287bdba4a7104e1", preview_type: "latest_preview", url_path: window.location.pathname, document_id: documentId }; }
+        function tick() {
+            var now = detect();
+            if (now && !shown) {
+                shown = true;
+                window.parent.postMessage({ type: 'PREVIEW_TEMPLATE_HOME_SHOWN', payload: payload() }, '*');
+            } else if (!now && (shown || !booted)) {
+                shown = false;
+                window.parent.postMessage({ type: 'PREVIEW_TEMPLATE_HOME_CLEARED', payload: payload() }, '*');
+            }
+            booted = true;
+        }
+        function start() {
+            tick();
+            new MutationObserver(tick).observe(document.body, { childList: true, subtree: true, characterData: true });
+        }
+        if (document.body) { start(); }
+        else { document.addEventListener('DOMContentLoaded', start, { once: true }); }
+    })();
+    </script><script>
+    (function() {
+        if (window.self === window.top) return;
+        function postUnsupported(reason) {
+            window.parent.postMessage({
+                type: 'IFRAME_FIRST_CONTENTFUL_PAINT_UNSUPPORTED',
+                payload: { reason: reason, userAgent: navigator.userAgent }
+            }, '*');
+        }
+        if (typeof PerformanceObserver === 'undefined') {
+            postUnsupported('no_performance_observer');
+            return;
+        }
+        try {
+            var obs = new PerformanceObserver(function(list) {
+                var entries = list.getEntries();
+                for (var i = 0; i < entries.length; i++) {
+                    if (entries[i].name === 'first-contentful-paint') {
+                        obs.disconnect();
+                        window.parent.postMessage({ type: 'IFRAME_FIRST_CONTENTFUL_PAINT' }, '*');
+                        return;
+                    }
+                }
+            });
+            obs.observe({ type: 'paint', buffered: true });
+        } catch (e) {
+            postUnsupported('observe_threw:' + (e && e.name ? e.name : 'Error'));
+        }
+    })();
+    </script><script>
+    (function() {
+        if (window.self === window.top) return;
+        var lastUrl = window.location.href;
+        function notify() {
+            var url = window.location.href;
+            if (url === lastUrl) return;
+            lastUrl = url;
+            window.parent.postMessage({ type: 'APP_CHANGED_URL', url: url }, '*');
+        }
+        var origPush = history.pushState.bind(history);
+        history.pushState = function() { origPush.apply(history, arguments); notify(); };
+        var origReplace = history.replaceState.bind(history);
+        history.replaceState = function() { origReplace.apply(history, arguments); notify(); };
+        window.addEventListener('popstate', notify);
+        window.parent.postMessage({ type: 'APP_CHANGED_URL', url: window.location.href }, '*');
+    })();
+    </script><script>
+        (function() {
+            var INTERVAL_MS = 30 * 60 * 1000;
+            var PROBE_MS = 15 * 1000;
+            var last = Date.now();
+            function renew() {
+                last = Date.now();
+                fetch("/base44-preview-session", {
+                    credentials: 'same-origin', cache: 'no-store', headers: {"x-base44-preview-keepalive": "1"}
+                }).then(function(r) {
+                    if ((r.status === 401 || r.status === 403) && window.self !== window.top) window.parent.postMessage({ type: "preview:sessionExpired" }, '*');
+                }).catch(function() {});
+            }
+            setInterval(renew, INTERVAL_MS);
+            document.addEventListener('visibilitychange', function() {
+                if (document.visibilityState === 'visible' && Date.now() - last >= INTERVAL_MS) renew();
+            });
+            // A refused module is an opaque load error (WebKit has no responseStatus), and a grant keyed on IP+UA
+            // ends mid-page when the client's IP changes, so ask whether the session is still there.
+            var pending = 0;
+            function probe() {
+                var wait = last + PROBE_MS - Date.now();
+                if (wait <= 0) renew();
+                else if (!pending) pending = setTimeout(function() { pending = 0; renew(); }, wait);
+            }
+            window.addEventListener('error', probe, true);
+            window.addEventListener('unhandledrejection', probe);
+        })();
+        </script><script src="./datadog-rum.js"></script><script src="./datadog-logs.js"></script></head>
+  <body>
+    <div id="root"><div class="min-h-screen bg-brand-paper"><header class="sticky top-0 z-50 border-b border-brand-green/10 bg-brand-paper/95 backdrop-blur"><div class="mx-auto flex max-w-6xl items-center justify-between gap-6 px-5 py-3 md:px-8"><div class="flex items-center gap-3"><button type="button" aria-label="Toggle dark mode" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-brand-green/20 bg-brand-paper text-brand-green transition-colors hover:border-brand-cyan hover:text-brand-blue"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon h-4 w-4"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></button><a class="flex items-center gap-3" href="https://preview--elgin-spark-link.base44.app/" data-discover="true"><img src="./13552a358c0075c9a79999e6159c48ab_elgin-stem-seal.png" alt="Elgin STEM Society seal" class="h-10 w-10 shrink-0"><span class="leading-none"><span class="block font-display text-[13px] font-semibold uppercase tracking-[0.18em] text-brand-green">Elgin STEM Society</span><span class="mt-1.5 block text-[9px] uppercase tracking-[0.3em] text-brand-cyan">Elgin, Illinois</span></span></a></div><nav class="hidden items-center gap-4 lg:flex xl:gap-6"><a href="https://preview--elgin-spark-link.base44.app/#what-we-do" class="text-[10px] font-semibold uppercase tracking-[0.14em] text-brand-ink/75 transition-colors hover:text-brand-blue xl:text-[11px] xl:tracking-[0.18em]">What we do</a><a href="https://preview--elgin-spark-link.base44.app/#who-can-join" class="text-[10px] font-semibold uppercase tracking-[0.14em] text-brand-ink/75 transition-colors hover:text-brand-blue xl:text-[11px] xl:tracking-[0.18em]">Who can join</a><a href="https://preview--elgin-spark-link.base44.app/#get-involved" class="text-[10px] font-semibold uppercase tracking-[0.14em] text-brand-ink/75 transition-colors hover:text-brand-blue xl:text-[11px] xl:tracking-[0.18em]">Get involved</a><button type="button" class="inline-flex items-center gap-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-brand-ink/75 transition-colors hover:text-brand-blue xl:text-[11px] xl:tracking-[0.18em]" id="radix-:r0:" aria-haspopup="menu" aria-expanded="false" data-state="closed">Explore<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-3 w-3"><path d="m6 9 6 6 6-6"></path></svg></button><a class="rounded-full bg-brand-green px-4 py-2.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:bg-brand-blue xl:px-5 xl:text-[11px] xl:tracking-[0.2em]" href="https://preview--elgin-spark-link.base44.app/apply" data-discover="true">Apply</a></nav><button type="button" aria-label="Toggle menu" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-green/20 text-brand-green lg:hidden"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu h-5 w-5"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button></div></header><main><section id="top" class="paper-grid relative overflow-hidden"><div class="hero-glow pointer-events-none absolute inset-x-0 top-0 h-[460px] bg-gradient-to-b from-brand-sky/80 via-brand-mist/40 to-transparent"></div><div class="relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-16 pt-12 md:grid-cols-[1.1fr_0.9fr] md:gap-14 md:px-8 md:pb-24 md:pt-16"><div><p class="flex items-center gap-3 text-[14px] font-semibold uppercase tracking-[0.26em] text-brand-cyan"><span class="h-px w-10 bg-brand-cyan"></span>A community for curious minds</p><h1 class="mt-6 font-display text-[2.6rem] leading-[1.03] tracking-[-0.02em] text-brand-green sm:text-[3.4rem] lg:text-[4rem]">Where curiosity<span class="block italic text-brand-blue">becomes motion.</span></h1><p class="mt-6 max-w-md text-[14px] leading-relaxed text-brand-ink md:text-[15px]">Interested in science, technology, engineering or math? Join the Elgin STEM Society — a place to connect, learn and collaborate with others who share your curiosity, from anywhere.</p><div class="mt-8 flex flex-wrap items-center gap-3"><a href="https://preview--elgin-spark-link.base44.app/?hide_badge=true&amp;base44_data_env=prod&amp;server_url=https%3A%2F%2Fpreview--elgin-spark-link.base44.app&amp;functions_version=preview&amp;_b44_commit=4c27c36c4be1b1507c975d9c1e5589c81a7f4daf&amp;previewFE_version=1&amp;previewFE_build=3618ca84f370eb3d075402dcd548573ef096ad99#join" class="group inline-flex items-center gap-2 rounded-full bg-brand-green px-6 py-3.5 text-[12px] font-semibold uppercase tracking-[0.2em] text-white transition-colors hover:bg-brand-blue">Join the society<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4 transition-transform group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="https://preview--elgin-spark-link.base44.app/?hide_badge=true&amp;base44_data_env=prod&amp;server_url=https%3A%2F%2Fpreview--elgin-spark-link.base44.app&amp;functions_version=preview&amp;_b44_commit=4c27c36c4be1b1507c975d9c1e5589c81a7f4daf&amp;previewFE_version=1&amp;previewFE_build=3618ca84f370eb3d075402dcd548573ef096ad99#what-we-do" class="inline-flex items-center gap-2 rounded-full border border-brand-green/25 px-6 py-3.5 text-[12px] font-semibold uppercase tracking-[0.2em] text-brand-green transition-colors hover:border-brand-cyan hover:text-brand-blue">What we do</a></div><p class="mt-6 flex items-center gap-2 text-[13px] text-brand-ink/70"><span class="inline-block h-1.5 w-1.5 rounded-full bg-brand-cyan"></span>Anyone can join at any time — there is no window to catch.</p></div><div class="overflow-hidden rounded-sm border border-brand-green/15 bg-brand-green shadow-[0_24px_60px_-32px_rgba(11,70,53,0.55)]"><div role="button" tabindex="0" aria-label="Tap the circuit to send a pulse through it" class="relative aspect-[4/5] w-full cursor-pointer touch-manipulation select-none focus-visible:outline-none"><span class="inline-block relative h-full w-full object-cover" data-base44-image="" data-base44-image-src="https://media.base44.com/images/public/6ae840d3f287bdba4a7104e1/284ccdd7b_generated_788b30e3.png"><span class="block relative w-full h-full overflow-hidden"><img src="./284ccdd7b_generated_788b30e3.png" srcset="https://media.base44.com/images/public/6ae840d3f287bdba4a7104e1/284ccdd7b_generated_788b30e3.png/v1/fill/w_430,h_538,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/284ccdd7b_generated_788b30e3.png 1x, https://media.base44.com/images/public/6ae840d3f287bdba4a7104e1/284ccdd7b_generated_788b30e3.png/v1/fill/w_860,h_1075,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/284ccdd7b_generated_788b30e3.png 2x, https://media.base44.com/images/public/6ae840d3f287bdba4a7104e1/284ccdd7b_generated_788b30e3.png/v1/fill/w_1290,h_1613,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/284ccdd7b_generated_788b30e3.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="A circuit board of glowing cyan traces on dark green glass"></span></span><span class="pointer-events-none absolute bottom-3 left-3 rounded-full bg-brand-green/85 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-white backdrop-blur-sm">Tap Me!</span></div></div></div></section><section class="border-y border-brand-green/10 bg-brand-mist"><div class="mx-auto grid max-w-6xl gap-px px-5 sm:grid-cols-3 md:px-8"><div class="border-b border-brand-green/10 py-6 last:border-b-0 sm:border-b-0 sm:border-l sm:border-brand-green/10 sm:pl-6 sm:first:border-l-0 sm:first:pl-0"><p class="text-[10px] font-semibold uppercase tracking-[0.28em] text-brand-cyan">Open to</p><p class="mt-2 font-display text-[19px] leading-snug text-brand-green">6th to 12th grade</p></div><div class="border-b border-brand-green/10 py-6 last:border-b-0 sm:border-b-0 sm:border-l sm:border-brand-green/10 sm:pl-6 sm:first:border-l-0 sm:first:pl-0"><p class="text-[10px] font-semibold uppercase tracking-[0.28em] text-brand-cyan">Where</p><p class="mt-2 font-display text-[19px] leading-snug text-brand-green">Anywhere</p></div><div class="border-b border-brand-green/10 py-6 last:border-b-0 sm:border-b-0 sm:border-l sm:border-brand-green/10 sm:pl-6 sm:first:border-l-0 sm:first:pl-0"><p class="text-[10px] font-semibold uppercase tracking-[0.28em] text-brand-cyan">Meetings</p><p class="mt-2 font-display text-[19px] leading-snug text-brand-green">Online, on Google Meet</p></div></div></section><section class="border-b border-brand-green/10 bg-brand-sky/45"><div class="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-20"><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-blue">01</span><span class="h-px w-8 bg-brand-cyan/60"></span>Our mission</p><h2 class="mt-5 max-w-3xl font-display text-[2rem] leading-[1.08] tracking-[-0.01em] text-brand-green sm:text-[2.7rem]">Learning that is free, hands-on and peer-led.</h2><div class="mt-7 flex flex-wrap gap-2.5"><span class="rounded-full border border-brand-cyan/40 bg-white/70 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-green">Curiosity</span><span class="rounded-full border border-brand-cyan/40 bg-white/70 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-green">Teamwork</span><span class="rounded-full border border-brand-cyan/40 bg-white/70 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-green">Inclusivity</span></div></div></section><section id="what-is-stem" class="border-b border-brand-green/10 bg-brand-paper"><div class="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24"><div class="grid gap-10 md:grid-cols-[0.85fr_1.15fr] md:gap-16"><div><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-blue">02</span><span class="h-px w-8 bg-brand-cyan/60"></span>What is STEM</p><h2 class="mt-5 font-display text-[2rem] leading-[1.06] tracking-[-0.01em] text-brand-green sm:text-[2.6rem]">Four subjects that are really one habit.</h2></div><div class="grid gap-px overflow-hidden rounded-sm border border-brand-green/12 bg-brand-green/12 sm:grid-cols-2"><div class="bg-white p-6 md:p-7"><span class="font-display text-[30px] leading-none text-brand-cyan">S</span><h3 class="mt-3 font-display text-[19px] leading-snug text-brand-green">Science</h3><p class="mt-2 text-[13px] leading-relaxed text-brand-ink/85">Asking questions about the natural world, and testing the answers.</p></div><div class="bg-white p-6 md:p-7"><span class="font-display text-[30px] leading-none text-brand-cyan">T</span><h3 class="mt-3 font-display text-[19px] leading-snug text-brand-green">Technology</h3><p class="mt-2 text-[13px] leading-relaxed text-brand-ink/85">The tools and systems people build to solve problems.</p></div><div class="bg-white p-6 md:p-7"><span class="font-display text-[30px] leading-none text-brand-cyan">E</span><h3 class="mt-3 font-display text-[19px] leading-snug text-brand-green">Engineering</h3><p class="mt-2 text-[13px] leading-relaxed text-brand-ink/85">Designing and building things that work, then making them better.</p></div><div class="bg-white p-6 md:p-7"><span class="font-display text-[30px] leading-none text-brand-cyan">M</span><h3 class="mt-3 font-display text-[19px] leading-snug text-brand-green">Mathematics</h3><p class="mt-2 text-[13px] leading-relaxed text-brand-ink/85">The patterns, structures and proofs underneath all of it.</p></div></div></div><a href="https://preview--elgin-spark-link.base44.app/periodic-table" class="group mt-10 inline-flex items-center gap-2 rounded-full border border-brand-green/25 px-5 py-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-green transition-colors hover:border-brand-cyan hover:text-brand-blue">Open the periodic table<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4 transition-transform group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></section><section id="what-we-do" class="border-b border-brand-green/10 bg-brand-paper"><div class="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24"><div class="max-w-2xl"><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-blue">03</span><span class="h-px w-8 bg-brand-cyan/60"></span>What we do</p><h2 class="mt-5 font-display text-[2rem] leading-tight tracking-[-0.01em] text-brand-green sm:text-[2.6rem]">Four things, every meeting.</h2></div><div class="mt-12 grid gap-px overflow-hidden rounded-sm border border-brand-green/12 bg-brand-green/12 sm:grid-cols-2"><article class="group bg-white p-7 transition-colors duration-300 hover:bg-brand-sky/40 md:p-9"><div class="flex items-baseline gap-3"><span class="font-mono text-[12px] text-brand-cyan">01</span><span class="h-px flex-1 bg-brand-cyan/25"></span></div><h3 class="mt-4 font-display text-[21px] leading-snug text-brand-green md:text-[23px]">Explore STEM topics</h3><p class="mt-3 text-[14px] leading-relaxed text-brand-ink/85">Discover exciting ideas and concepts across science, technology, engineering, and mathematics.</p></article><article class="group bg-white p-7 transition-colors duration-300 hover:bg-brand-sky/40 md:p-9"><div class="flex items-baseline gap-3"><span class="font-mono text-[12px] text-brand-cyan">02</span><span class="h-px flex-1 bg-brand-cyan/25"></span></div><h3 class="mt-4 font-display text-[21px] leading-snug text-brand-green md:text-[23px]">Hands-on activities</h3><p class="mt-3 text-[14px] leading-relaxed text-brand-ink/85">Participate in challenges, projects, and activities that bring STEM to life — pendulums, spinning rigs, and problems worked out together.</p></article><article class="group bg-white p-7 transition-colors duration-300 hover:bg-brand-sky/40 md:p-9"><div class="flex items-baseline gap-3"><span class="font-mono text-[12px] text-brand-cyan">03</span><span class="h-px flex-1 bg-brand-cyan/25"></span></div><h3 class="mt-4 font-display text-[21px] leading-snug text-brand-green md:text-[23px]">Collaborate and connect</h3><p class="mt-3 text-[14px] leading-relaxed text-brand-ink/85">Meet students with similar interests and work together to solve problems.</p></article><article class="group bg-white p-7 transition-colors duration-300 hover:bg-brand-sky/40 md:p-9"><div class="flex items-baseline gap-3"><span class="font-mono text-[12px] text-brand-cyan">04</span><span class="h-px flex-1 bg-brand-cyan/25"></span></div><h3 class="mt-4 font-display text-[21px] leading-snug text-brand-green md:text-[23px]">Build skills</h3><p class="mt-3 text-[14px] leading-relaxed text-brand-ink/85">Develop creativity, teamwork, and problem-solving skills that can be useful in school and beyond.</p></article></div></div></section><section id="how-it-works" class="border-b border-brand-green/10 bg-brand-paper"><div class="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24"><div class="max-w-2xl"><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-blue">04</span><span class="h-px w-8 bg-brand-cyan/60"></span>How it works</p><h2 class="mt-5 font-display text-[2rem] leading-tight tracking-[-0.01em] text-brand-green sm:text-[2.6rem]">Getting started takes four steps.</h2></div><div class="mt-10 rounded-sm border border-brand-green/15 bg-brand-sky/60 p-7 md:p-9"><div class="flex items-baseline gap-4"><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-brand-cyan/50 font-mono text-[13px] text-brand-blue">1</span><h3 class="font-display text-[21px] leading-snug text-brand-green">Sign up</h3></div><p class="mt-3 pl-12 text-[14px] leading-relaxed text-brand-ink">Applications are open all year, to students in 6th through 12th grade anywhere.</p><ol class="mt-4 space-y-2 pl-12"><li class="flex gap-3 text-[13px] leading-relaxed text-brand-ink/85"><span class="font-mono text-[12px] text-brand-cyan">1.</span>Open the application page and choose student or mentor.</li><li class="flex gap-3 text-[13px] leading-relaxed text-brand-ink/85"><span class="font-mono text-[12px] text-brand-cyan">2.</span>Fill in the form — it takes about a minute.</li><li class="flex gap-3 text-[13px] leading-relaxed text-brand-ink/85"><span class="font-mono text-[12px] text-brand-cyan">3.</span>Watch your email: an officer replies with the meeting link and details.</li></ol><a href="https://preview--elgin-spark-link.base44.app/apply" class="group ml-12 mt-6 inline-flex items-center gap-2 rounded-full bg-brand-green px-5 py-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-white transition-colors hover:bg-brand-blue">Open the application<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4 transition-transform group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div><div class="mt-5 grid gap-px overflow-hidden rounded-sm border border-brand-green/12 bg-brand-green/12 md:grid-cols-3"><div class="bg-white p-7 md:p-8"><span class="flex h-9 w-9 items-center justify-center rounded-full border border-brand-cyan/50 font-mono text-[13px] text-brand-blue">2</span><h3 class="mt-5 font-display text-[20px] leading-snug text-brand-green">Find a session</h3><p class="mt-3 text-[14px] leading-relaxed text-brand-ink/85">Browse upcoming sessions and RSVP. No experience needed.</p></div><div class="bg-white p-7 md:p-8"><span class="flex h-9 w-9 items-center justify-center rounded-full border border-brand-cyan/50 font-mono text-[13px] text-brand-blue">3</span><h3 class="mt-5 font-display text-[20px] leading-snug text-brand-green">Show up and learn</h3><p class="mt-3 text-[14px] leading-relaxed text-brand-ink/85">Join a tutor-led session online and build something real, together.</p></div><div class="bg-white p-7 md:p-8"><span class="flex h-9 w-9 items-center justify-center rounded-full border border-brand-cyan/50 font-mono text-[13px] text-brand-blue">4</span><h3 class="mt-5 font-display text-[20px] leading-snug text-brand-green">Check in and grow</h3><p class="mt-3 text-[14px] leading-relaxed text-brand-ink/85">Check in with the host code to build your streak, then keep learning with our lesson plans.</p></div></div><p class="mt-7 flex items-start gap-2.5 text-[13px] text-brand-ink/70"><span class="mt-2 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-brand-cyan"></span>Meetings are held online, on Google Meet — we send the link to your email once your application is in.</p></div></section><section class="bg-brand-green text-white"><div class="mx-auto grid max-w-6xl items-center gap-10 px-5 py-16 md:grid-cols-[0.95fr_1.05fr] md:gap-14 md:px-8 md:py-24"><div class="order-2 md:order-1"><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-sky"><span class="font-mono text-[11px] tracking-normal text-brand-cyan">05</span><span class="h-px w-8 bg-brand-cyan/60"></span>What we have actually worked on</p><h2 class="mt-5 font-display text-[2rem] leading-[1.08] tracking-[-0.01em] sm:text-[2.6rem]">Rotational mechanics and calculus — not robotics.</h2><ul class="mt-7 grid gap-x-8 gap-y-2.5 sm:grid-cols-2"><li class="flex items-start gap-3 text-[13px] text-white/90"><span class="mt-2 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-brand-cyan"></span>Angular velocity &amp; torque</li><li class="flex items-start gap-3 text-[13px] text-white/90"><span class="mt-2 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-brand-cyan"></span>Moment of inertia</li><li class="flex items-start gap-3 text-[13px] text-white/90"><span class="mt-2 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-brand-cyan"></span>Conservation of angular momentum</li><li class="flex items-start gap-3 text-[13px] text-white/90"><span class="mt-2 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-brand-cyan"></span>Derivatives &amp; rates of change</li><li class="flex items-start gap-3 text-[13px] text-white/90"><span class="mt-2 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-brand-cyan"></span>Limits and accumulated change</li></ul></div><div class="order-1 md:order-2"><div class="overflow-hidden rounded-sm border border-white/15"><div class="relative aspect-[16/10] w-full"><span class="inline-block relative h-full w-full object-cover" data-base44-image="" data-base44-image-src="https://media.base44.com/images/public/6ae840d3f287bdba4a7104e1/e92d703c9_generated_9cbd06a6.png"><span class="block relative w-full h-full overflow-hidden"><img src="./e92d703c9_generated_9cbd06a6.png" alt="" aria-hidden="true" class="w-full h-full inset-0 absolute" style="object-fit: cover; filter: blur(10px); transform: scale(1.1);"><img src="./e92d703c9_generated_9cbd06a6(1).png" srcset="https://media.base44.com/images/public/6ae840d3f287bdba4a7104e1/e92d703c9_generated_9cbd06a6.png/v1/fill/w_502,h_314,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/e92d703c9_generated_9cbd06a6.png 1x, https://media.base44.com/images/public/6ae840d3f287bdba4a7104e1/e92d703c9_generated_9cbd06a6.png/v1/fill/w_1004,h_627,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/e92d703c9_generated_9cbd06a6.png 2x, https://media.base44.com/images/public/6ae840d3f287bdba4a7104e1/e92d703c9_generated_9cbd06a6.png/v1/fill/w_1506,h_941,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/e92d703c9_generated_9cbd06a6.png 3x" loading="lazy" class="w-full h-full inset-0 absolute object-cover" alt="Light trails tracing a pendulum's arc across a dark green field"></span></span><div class="absolute inset-0 bg-brand-green/25"></div><div class="absolute inset-0 touch-manipulation select-none cursor-default"><svg viewBox="0 0 200 125" class="h-full w-full" aria-label="Press the dot to place it at the bottom of the swing"><line x1="66" y1="16" x2="134" y2="16" stroke="currentColor" stroke-width="1.4" class="text-white/40"></line><path d="M 20.262188507256283 48.21616703376843 A 86 86 0 0 1 179.73781149274373 48.21616703376843" fill="none" stroke="currentColor" stroke-width="0.9" stroke-dasharray="4 5" class="text-white/30"></path><line x1="100" y1="16" x2="100" y2="102" stroke="currentColor" stroke-width="0.7" stroke-dasharray="2 4" class="text-brand-cyan/40"></line><line x1="100" y1="16" x2="51.90941030151576" y2="87.29723123973358" stroke="currentColor" stroke-width="1.6" class="text-white/85"></line><circle cx="100" cy="16" r="3" fill="currentColor" class="text-white"></circle><circle cx="51.90941030151576" cy="87.29723123973358" r="9" fill="currentColor" opacity="0.18" class="text-brand-cyan"></circle><circle cx="51.90941030151576" cy="87.29723123973358" r="5" fill="currentColor" class="text-brand-cyan"></circle></svg><p class="pointer-events-none absolute left-1/2 top-3 -translate-x-1/2 whitespace-nowrap rounded-full bg-brand-green/80 px-3 py-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-white/90">Press the dot to drop it to the bottom</p></div></div></div><p class="mt-3 font-mono text-[11px] uppercase tracking-[0.2em] text-brand-cyan">Pendulum motion, plotted</p></div></div></section><section id="who-can-join" class="border-b border-brand-green/10 bg-brand-paper"><div class="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-2 md:gap-16 md:px-8 md:py-24"><div><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-blue">06</span><span class="h-px w-8 bg-brand-cyan/60"></span>Who can join</p><h2 class="mt-5 font-display text-[2rem] leading-[1.06] tracking-[-0.01em] text-brand-green sm:text-[2.7rem]">Anyone can join, <span class="italic text-brand-blue">at any time.</span></h2><p class="mt-5 max-w-md text-[14px] leading-relaxed text-brand-ink">Open to students in 6th through 12th grade anywhere in the world. Every session and lesson plan is free.</p></div><div class="rounded-sm border border-brand-green/15 bg-brand-sky/50 p-7 md:p-9"><p class="text-[10px] font-semibold uppercase tracking-[0.28em] text-brand-cyan">Membership, in three lines</p><ul class="mt-5 space-y-3.5"><li class="flex items-start gap-3 text-[14px] leading-relaxed text-brand-ink"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 h-4 w-4 shrink-0 text-brand-cyan"><path d="M20 6 9 17l-5-5"></path></svg>You are in 6th through 12th grade</li><li class="flex items-start gap-3 text-[14px] leading-relaxed text-brand-ink"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 h-4 w-4 shrink-0 text-brand-cyan"><path d="M20 6 9 17l-5-5"></path></svg>You can join from anywhere</li><li class="flex items-start gap-3 text-[14px] leading-relaxed text-brand-ink"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 h-4 w-4 shrink-0 text-brand-cyan"><path d="M20 6 9 17l-5-5"></path></svg>You are interested in exploring STEM</li></ul></div></div></section><section id="why-join" class="border-b border-brand-green/10 bg-brand-mist"><div class="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24"><div class="grid gap-10 md:grid-cols-[0.85fr_1.15fr] md:gap-16"><div><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-blue">07</span><span class="h-px w-8 bg-brand-cyan/60"></span>Why join</p><h2 class="mt-5 font-display text-[2rem] leading-[1.08] tracking-[-0.01em] text-brand-green sm:text-[2.5rem]">STEM is more than textbooks and equations.</h2><ul class="mt-6 space-y-3"><li class="flex items-baseline gap-3"><span class="font-display text-[16px] leading-none text-brand-cyan">S</span><span class="h-px w-5 bg-brand-cyan/40"></span><span class="text-[14px] tracking-[0.02em] text-brand-green">Science</span></li><li class="flex items-baseline gap-3"><span class="font-display text-[16px] leading-none text-brand-cyan">T</span><span class="h-px w-5 bg-brand-cyan/40"></span><span class="text-[14px] tracking-[0.02em] text-brand-green">Technology</span></li><li class="flex items-baseline gap-3"><span class="font-display text-[16px] leading-none text-brand-cyan">E</span><span class="h-px w-5 bg-brand-cyan/40"></span><span class="text-[14px] tracking-[0.02em] text-brand-green">Engineering</span></li><li class="flex items-baseline gap-3"><span class="font-display text-[16px] leading-none text-brand-cyan">M</span><span class="h-px w-5 bg-brand-cyan/40"></span><span class="text-[14px] tracking-[0.02em] text-brand-green">Mathematics</span></li></ul></div><div class="space-y-px overflow-hidden rounded-sm border border-brand-green/15 bg-brand-green/15"><div class="bg-brand-paper p-6 md:p-8"><div class="flex items-baseline gap-4"><span class="font-mono text-[12px] text-brand-cyan">01</span><h3 class="font-display text-[19px] leading-snug text-brand-green">Share ideas</h3></div><p class="mt-2 pl-8 text-[14px] leading-relaxed text-brand-ink/85">Bring a question you have been stuck on, or a topic you would like to explain to someone else.</p></div><div class="bg-brand-paper p-6 md:p-8"><div class="flex items-baseline gap-4"><span class="font-mono text-[12px] text-brand-cyan">02</span><h3 class="font-display text-[19px] leading-snug text-brand-green">Learn from one another</h3></div><p class="mt-2 pl-8 text-[14px] leading-relaxed text-brand-ink/85">Meetings are student-run, so everyone teaches a little and everyone asks questions.</p></div><div class="bg-brand-paper p-6 md:p-8"><div class="flex items-baseline gap-4"><span class="font-mono text-[12px] text-brand-cyan">03</span><h3 class="font-display text-[19px] leading-snug text-brand-green">Grow your interest in STEM</h3></div><p class="mt-2 pl-8 text-[14px] leading-relaxed text-brand-ink/85">Go past the textbook at whatever pace keeps you curious about the subject.</p></div></div></div><div id="volunteer" class="mt-6 rounded-sm border border-brand-green/15 bg-brand-sky/60 p-7 md:p-9"><p class="text-[10px] font-semibold uppercase tracking-[0.28em] text-brand-cyan">Volunteer with us</p><h3 class="mt-3 max-w-2xl font-display text-[21px] leading-snug text-brand-green">Your knowledge could help build a stronger STEM community everywhere.</h3><p class="mt-3 max-w-2xl text-[14px] leading-relaxed text-brand-ink">As a new organization we are looking for volunteers to share what they know — teaching a topic, leading a discussion or helping with a project. Student, educator or enthusiast, there is a place for you.</p><a href="mailto:elginstemsocietyofficial@gmail.com?subject=Volunteering%20with%20the%20Elgin%20STEM%20Society" class="mt-5 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-blue transition-colors hover:text-brand-green"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail h-4 w-4"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>Email us to volunteer</a></div></div></section><section id="get-involved" class="border-b border-brand-green/10 bg-brand-paper"><div class="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24"><div class="max-w-2xl"><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-blue">08</span><span class="h-px w-8 bg-brand-cyan/60"></span>Get involved</p><h2 class="mt-5 font-display text-[2rem] leading-tight tracking-[-0.01em] text-brand-green sm:text-[2.6rem]">There is a place for everyone.</h2></div><div class="mt-10 grid gap-px overflow-hidden rounded-sm border border-brand-green/12 bg-brand-green/12 md:grid-cols-3"><div class="flex flex-col bg-white p-7 md:p-8"><h3 class="font-display text-[20px] leading-snug text-brand-green">Learn with us</h3><p class="mt-3 flex-1 text-[14px] leading-relaxed text-brand-ink/85">Apply as a student, join sessions and build your streak. Free, every time.</p><a href="https://preview--elgin-spark-link.base44.app/apply?role=student" class="mt-6 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-blue transition-colors hover:text-brand-green">Student application<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div><div class="flex flex-col bg-white p-7 md:p-8"><h3 class="font-display text-[20px] leading-snug text-brand-green">Teach a session</h3><p class="mt-3 flex-1 text-[14px] leading-relaxed text-brand-ink/85">Step up and teach the students yourself. Mentors plan and lead their own sessions, write the lesson plans we hand out, and help run our events.</p><a href="https://preview--elgin-spark-link.base44.app/apply?role=mentor" class="mt-6 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-blue transition-colors hover:text-brand-green">Mentor application<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div><div class="flex flex-col bg-white p-7 md:p-8"><h3 class="font-display text-[20px] leading-snug text-brand-green">Support our work</h3><p class="mt-3 flex-1 text-[14px] leading-relaxed text-brand-ink/85">Interested in partnering or sponsoring? We would love to hear from you.</p><a href="mailto:elginstemsocietyofficial@gmail.com?subject=Supporting%20the%20Elgin%20STEM%20Society" class="mt-6 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-blue transition-colors hover:text-brand-green">Get in touch<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></section><section id="join" class="paper-grid border-b border-brand-green/10 bg-brand-paper"><div class="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24"><div class="max-w-2xl"><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-blue">09</span><span class="h-px w-8 bg-brand-cyan/60"></span>Join us</p><h2 class="mt-5 font-display text-[2rem] leading-[1.06] tracking-[-0.01em] text-brand-green sm:text-[2.6rem]">Two ways in — as a student, or as a mentor.</h2></div><div class="mt-10 grid gap-5 md:grid-cols-2"><a href="https://preview--elgin-spark-link.base44.app/apply?role=student" class="group flex flex-col rounded-sm border border-brand-green/15 bg-white p-7 transition-colors hover:border-brand-cyan/60 md:p-9"><div class="flex items-start justify-between gap-4"><span class="flex h-11 w-11 items-center justify-center rounded-full border border-brand-cyan/40 text-brand-green transition-colors group-hover:border-brand-green group-hover:bg-brand-green group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap h-5 w-5"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></span><span class="font-mono text-[12px] text-brand-cyan">01</span></div><h3 class="mt-5 font-display text-[22px] leading-snug text-brand-green">Student application</h3><p class="mt-3 flex-1 text-[14px] leading-relaxed text-brand-ink/85">For 6th through 12th grade, anywhere. No experience needed — sessions start from the basics.</p><span class="mt-6 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-blue">Open the application<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4 transition-transform group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span></a><a href="https://preview--elgin-spark-link.base44.app/apply?role=mentor" class="group flex flex-col rounded-sm border border-brand-green/15 bg-white p-7 transition-colors hover:border-brand-cyan/60 md:p-9"><div class="flex items-start justify-between gap-4"><span class="flex h-11 w-11 items-center justify-center rounded-full border border-brand-cyan/40 text-brand-green transition-colors group-hover:border-brand-green group-hover:bg-brand-green group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lightbulb h-5 w-5"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path><path d="M9 18h6"></path><path d="M10 22h4"></path></svg></span><span class="font-mono text-[12px] text-brand-cyan">02</span></div><h3 class="mt-5 font-display text-[22px] leading-snug text-brand-green">Mentor application</h3><p class="mt-3 flex-1 text-[14px] leading-relaxed text-brand-ink/85">Teach a topic, lead a discussion, help with activities, or work with students on a project.</p><span class="mt-6 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-blue">Open the application<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4 transition-transform group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span></a></div><p class="mt-6 text-[13px] leading-relaxed text-brand-ink/70">Applications go straight to <a href="mailto:elginstemsocietyofficial@gmail.com" class="ink-link">elginstemsocietyofficial@gmail.com</a>, so an officer will reply from there.</p></div></section><section class="border-b border-brand-green/10 bg-brand-green"><div class="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-[0.8fr_1.2fr] md:items-center md:px-8 md:py-20"><div><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-sky">10</span><span class="h-px w-8 bg-brand-cyan/60"></span>Next meeting</p><h2 class="mt-5 font-display text-[2rem] leading-[1.06] tracking-[-0.01em] text-white sm:text-[2.5rem]">Sunday, 3:00 PM.</h2><p class="mt-4 max-w-md text-[14px] leading-relaxed text-white/70">We meet every Sunday at 3 PM Central Time, online on Google Meet. The clock resets itself each week once the meeting begins.</p><p class="mt-3 inline-flex items-center gap-2 rounded-full border border-white/20 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-brand-cyan">All times Central Time (CT)</p></div><div><div class="grid grid-cols-4 gap-2 sm:gap-3"><div class="rounded-sm border border-white/15 bg-white/[0.06] px-2 py-4 text-center sm:px-4 sm:py-6"><p class="font-mono text-[24px] leading-none text-white sm:text-[34px]">04</p><p class="mt-2 text-[9px] uppercase tracking-[0.24em] text-brand-sky sm:text-[10px]">Days</p></div><div class="rounded-sm border border-white/15 bg-white/[0.06] px-2 py-4 text-center sm:px-4 sm:py-6"><p class="font-mono text-[24px] leading-none text-white sm:text-[34px]">10</p><p class="mt-2 text-[9px] uppercase tracking-[0.24em] text-brand-sky sm:text-[10px]">Hours</p></div><div class="rounded-sm border border-white/15 bg-white/[0.06] px-2 py-4 text-center sm:px-4 sm:py-6"><p class="font-mono text-[24px] leading-none text-white sm:text-[34px]">56</p><p class="mt-2 text-[9px] uppercase tracking-[0.24em] text-brand-sky sm:text-[10px]">Minutes</p></div><div class="rounded-sm border border-white/15 bg-white/[0.06] px-2 py-4 text-center sm:px-4 sm:py-6"><p class="font-mono text-[24px] leading-none text-white sm:text-[34px]">07</p><p class="mt-2 text-[9px] uppercase tracking-[0.24em] text-brand-sky sm:text-[10px]">Seconds</p></div></div></div></div></section><section id="polls" class="border-b border-brand-green/10 bg-brand-paper"><div class="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24"><div class="max-w-2xl"><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-blue">11</span><span class="h-px w-8 bg-brand-cyan/60"></span>Polls</p><h2 class="mt-5 font-display text-[2rem] leading-tight tracking-[-0.01em] text-brand-green sm:text-[2.6rem]">This week’s polls.</h2></div><div class="mt-10 rounded-sm border border-dashed border-brand-green/25 bg-brand-sky/40 p-8 text-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column mx-auto h-6 w-6 text-brand-cyan"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg><p class="mt-3 font-display text-[20px] text-brand-green">No polls this week.</p><p class="mt-2 text-[13px] text-brand-ink/70">Check back next week, or bring a question for the next meeting.</p></div></div></section><section id="contact" class="bg-brand-paper"><div class="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24"><div class="max-w-2xl"><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-blue">13</span><span class="h-px w-8 bg-brand-cyan/60"></span>Contact</p><h2 class="mt-5 font-display text-[2rem] leading-[1.06] tracking-[-0.01em] text-brand-green sm:text-[2.6rem]">Talk to a person, not a form.</h2></div><a href="mailto:elginstemsocietyofficial@gmail.com" class="mt-8 flex flex-col gap-1 rounded-sm border border-brand-green/15 bg-brand-sky/60 p-6 transition-colors hover:border-brand-cyan/60 sm:flex-row sm:items-center sm:justify-between sm:p-7"><span class="text-[10px] font-semibold uppercase tracking-[0.28em] text-brand-cyan">Society inbox</span><span class="inline-flex items-center gap-2 font-display text-[19px] text-brand-green"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail h-4 w-4"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>elginstemsocietyofficial@gmail.com</span></a><div class="mt-5 grid gap-5 sm:grid-cols-2 md:grid-cols-3"><div class="rounded-sm border border-brand-green/15 bg-white p-7 transition-colors duration-300 hover:border-brand-cyan/60 md:p-8"><p class="font-display text-[21px] leading-snug text-brand-green">Krishiv Mahadik</p><p class="mt-1 text-[10px] font-semibold uppercase tracking-[0.24em] text-brand-cyan">Founder</p><a href="mailto:mahadikkrishivs@gmail.com" class="mt-4 inline-flex items-center gap-2 break-all text-[15px] text-brand-blue transition-colors hover:text-brand-green"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail h-4 w-4 shrink-0"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>mahadikkrishivs@gmail.com</a></div><div class="rounded-sm border border-brand-green/15 bg-white p-7 transition-colors duration-300 hover:border-brand-cyan/60 md:p-8"><p class="font-display text-[21px] leading-snug text-brand-green">Shankar Noone</p><p class="mt-1 text-[10px] font-semibold uppercase tracking-[0.24em] text-brand-cyan">Co-Founder</p><a href="mailto:shankarnoone@gmail.com" class="mt-4 inline-flex items-center gap-2 break-all text-[15px] text-brand-blue transition-colors hover:text-brand-green"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail h-4 w-4 shrink-0"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>shankarnoone@gmail.com</a></div><div class="rounded-sm border border-brand-green/15 bg-white p-7 transition-colors duration-300 hover:border-brand-cyan/60 md:p-8"><p class="font-display text-[21px] leading-snug text-brand-green">Yug Daji</p><p class="mt-1 text-[10px] font-semibold uppercase tracking-[0.24em] text-brand-cyan">President</p><a href="mailto:Dajivarsha@gmail.com" class="mt-4 inline-flex items-center gap-2 break-all text-[15px] text-brand-blue transition-colors hover:text-brand-green"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail h-4 w-4 shrink-0"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>Dajivarsha@gmail.com</a></div></div></div></section><section id="faq" class="border-b border-brand-green/10 bg-brand-mist"><div class="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-[0.75fr_1.25fr] md:px-8 md:py-24"><div><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-blue">12</span><span class="h-px w-8 bg-brand-cyan/60"></span>FAQ</p><h2 class="mt-5 font-display text-[2rem] leading-tight tracking-[-0.01em] text-brand-green sm:text-[2.5rem]">Common questions</h2></div><div class="w-full" data-orientation="vertical"><div data-state="closed" data-orientation="vertical" class="border-b border-brand-green/15"><h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button" aria-controls="radix-:r3:" aria-expanded="false" data-state="closed" data-orientation="vertical" id="radix-:r2:" class="flex flex-1 items-center justify-between py-4 font-medium transition-all text-left [&amp;[data-state=open]&gt;svg]:rotate-180 font-display text-[17px] leading-snug text-brand-green hover:no-underline md:text-[18px]" data-radix-collection-item="">What is the Elgin STEM Society?<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></button></h3><div data-state="closed" id="radix-:r3:" hidden="" role="region" aria-labelledby="radix-:r2:" data-orientation="vertical" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"></div></div><div data-state="closed" data-orientation="vertical" class="border-b border-brand-green/15"><h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button" aria-controls="radix-:r5:" aria-expanded="false" data-state="closed" data-orientation="vertical" id="radix-:r4:" class="flex flex-1 items-center justify-between py-4 font-medium transition-all text-left [&amp;[data-state=open]&gt;svg]:rotate-180 font-display text-[17px] leading-snug text-brand-green hover:no-underline md:text-[18px]" data-radix-collection-item="">Is it really free?<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></button></h3><div data-state="closed" id="radix-:r5:" hidden="" role="region" aria-labelledby="radix-:r4:" data-orientation="vertical" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"></div></div><div data-state="closed" data-orientation="vertical" class="border-b border-brand-green/15"><h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button" aria-controls="radix-:r7:" aria-expanded="false" data-state="closed" data-orientation="vertical" id="radix-:r6:" class="flex flex-1 items-center justify-between py-4 font-medium transition-all text-left [&amp;[data-state=open]&gt;svg]:rotate-180 font-display text-[17px] leading-snug text-brand-green hover:no-underline md:text-[18px]" data-radix-collection-item="">Who can join?<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></button></h3><div data-state="closed" id="radix-:r7:" hidden="" role="region" aria-labelledby="radix-:r6:" data-orientation="vertical" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"></div></div><div data-state="closed" data-orientation="vertical" class="border-b border-brand-green/15"><h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button" aria-controls="radix-:r9:" aria-expanded="false" data-state="closed" data-orientation="vertical" id="radix-:r8:" class="flex flex-1 items-center justify-between py-4 font-medium transition-all text-left [&amp;[data-state=open]&gt;svg]:rotate-180 font-display text-[17px] leading-snug text-brand-green hover:no-underline md:text-[18px]" data-radix-collection-item="">Do I need experience?<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></button></h3><div data-state="closed" id="radix-:r9:" hidden="" role="region" aria-labelledby="radix-:r8:" data-orientation="vertical" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"></div></div><div data-state="closed" data-orientation="vertical" class="border-b border-brand-green/15"><h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button" aria-controls="radix-:rb:" aria-expanded="false" data-state="closed" data-orientation="vertical" id="radix-:ra:" class="flex flex-1 items-center justify-between py-4 font-medium transition-all text-left [&amp;[data-state=open]&gt;svg]:rotate-180 font-display text-[17px] leading-snug text-brand-green hover:no-underline md:text-[18px]" data-radix-collection-item="">Where are meetings held?<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></button></h3><div data-state="closed" id="radix-:rb:" hidden="" role="region" aria-labelledby="radix-:ra:" data-orientation="vertical" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"></div></div><div data-state="closed" data-orientation="vertical" class="border-b border-brand-green/15"><h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button" aria-controls="radix-:rd:" aria-expanded="false" data-state="closed" data-orientation="vertical" id="radix-:rc:" class="flex flex-1 items-center justify-between py-4 font-medium transition-all text-left [&amp;[data-state=open]&gt;svg]:rotate-180 font-display text-[17px] leading-snug text-brand-green hover:no-underline md:text-[18px]" data-radix-collection-item="">Can I join as both a student and a mentor?<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></button></h3><div data-state="closed" id="radix-:rd:" hidden="" role="region" aria-labelledby="radix-:rc:" data-orientation="vertical" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"></div></div><div data-state="closed" data-orientation="vertical" class="border-b border-brand-green/15"><h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button" aria-controls="radix-:rf:" aria-expanded="false" data-state="closed" data-orientation="vertical" id="radix-:re:" class="flex flex-1 items-center justify-between py-4 font-medium transition-all text-left [&amp;[data-state=open]&gt;svg]:rotate-180 font-display text-[17px] leading-snug text-brand-green hover:no-underline md:text-[18px]" data-radix-collection-item="">How do I become a mentor?<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></button></h3><div data-state="closed" id="radix-:rf:" hidden="" role="region" aria-labelledby="radix-:re:" data-orientation="vertical" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"></div></div><div data-state="closed" data-orientation="vertical" class="border-b border-brand-green/15"><h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button" aria-controls="radix-:rh:" aria-expanded="false" data-state="closed" data-orientation="vertical" id="radix-:rg:" class="flex flex-1 items-center justify-between py-4 font-medium transition-all text-left [&amp;[data-state=open]&gt;svg]:rotate-180 font-display text-[17px] leading-snug text-brand-green hover:no-underline md:text-[18px]" data-radix-collection-item="">How do streaks work?<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></button></h3><div data-state="closed" id="radix-:rh:" hidden="" role="region" aria-labelledby="radix-:rg:" data-orientation="vertical" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"></div></div><div data-state="closed" data-orientation="vertical" class="border-b border-brand-green/15"><h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button" aria-controls="radix-:rj:" aria-expanded="false" data-state="closed" data-orientation="vertical" id="radix-:ri:" class="flex flex-1 items-center justify-between py-4 font-medium transition-all text-left [&amp;[data-state=open]&gt;svg]:rotate-180 font-display text-[17px] leading-snug text-brand-green hover:no-underline md:text-[18px]" data-radix-collection-item="">How is my information used?<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></button></h3><div data-state="closed" id="radix-:rj:" hidden="" role="region" aria-labelledby="radix-:ri:" data-orientation="vertical" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"></div></div></div></div></section><section id="daily-fact" class="border-t border-brand-green/10 bg-brand-mist"><div class="mx-auto grid max-w-6xl gap-8 px-5 py-16 md:grid-cols-[0.8fr_1.2fr] md:items-center md:px-8 md:py-20"><div><p class="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-brand-cyan"><span class="font-mono text-[11px] tracking-normal text-brand-blue">16</span><span class="h-px w-8 bg-brand-cyan/60"></span>Daily fact</p><h2 class="mt-5 font-display text-[2rem] leading-tight tracking-[-0.01em] text-brand-green sm:text-[2.5rem]">One new STEM fact a day.</h2></div><div class="rounded-sm border border-brand-green/15 bg-brand-sky/50 p-7 md:p-9"><p class="text-[10px] font-semibold uppercase tracking-[0.24em] text-brand-green">Wednesday, December 30</p><p class="mt-4 font-display text-[22px] leading-snug text-brand-green md:text-[26px]">Helium was discovered in the Sun's spectrum before anyone found it on Earth.</p><div class="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-brand-green/15 pt-4"><p class="text-[11px] uppercase tracking-[0.2em] text-brand-ink/60">Next fact in</p><p class="font-mono text-[15px] tabular-nums text-brand-green">19:56:07</p></div></div></div></section></main><footer class="bg-brand-green text-white"><div class="spectrum-rule h-1 w-full"></div><div class="mx-auto max-w-6xl px-5 py-12 md:px-8 md:py-14"><div class="flex flex-col gap-10 md:flex-row md:items-start md:justify-between"><div class="max-w-sm"><div class="flex items-center gap-3"><img src="./13552a358c0075c9a79999e6159c48ab_elgin-stem-seal.png" alt="Elgin STEM Society seal" class="h-12 w-12 shrink-0"><div><p class="font-display text-[15px] font-semibold uppercase tracking-[0.16em]">Elgin STEM Society</p><p class="mt-1.5 text-[10px] uppercase tracking-[0.28em] text-brand-sky">Elgin, Illinois</p></div></div><p class="mt-5 text-[15px] leading-relaxed text-white/70">A community for curious minds exploring science, technology, engineering and mathematics — rotational mechanics and calculus included. Open to 6th through 12th grade, and anyone can join at any time.</p><a href="mailto:elginstemsocietyofficial@gmail.com" class="mt-5 inline-flex items-center gap-2 text-[15px] text-brand-sky underline decoration-brand-sky/40 decoration-1 underline-offset-4 transition-colors hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail h-4 w-4"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>elginstemsocietyofficial@gmail.com</a></div><nav class="grid gap-2.5 sm:grid-cols-2 sm:gap-x-16"><a href="https://preview--elgin-spark-link.base44.app/#what-we-do" class="text-[11px] uppercase tracking-[0.2em] text-white/75 transition-colors hover:text-brand-sky">What we do</a><a href="https://preview--elgin-spark-link.base44.app/#who-can-join" class="text-[11px] uppercase tracking-[0.2em] text-white/75 transition-colors hover:text-brand-sky">Who can join</a><a href="https://preview--elgin-spark-link.base44.app/#volunteer" class="text-[11px] uppercase tracking-[0.2em] text-white/75 transition-colors hover:text-brand-sky">Volunteer</a><a href="https://preview--elgin-spark-link.base44.app/#contact" class="text-[11px] uppercase tracking-[0.2em] text-white/75 transition-colors hover:text-brand-sky">Contact</a><a href="https://preview--elgin-spark-link.base44.app/#faq" class="text-[11px] uppercase tracking-[0.2em] text-white/75 transition-colors hover:text-brand-sky">FAQ</a><a href="https://preview--elgin-spark-link.base44.app/apply" class="text-[11px] uppercase tracking-[0.2em] text-white/75 transition-colors hover:text-brand-sky">Apply</a><a href="https://preview--elgin-spark-link.base44.app/#join" class="text-[11px] uppercase tracking-[0.2em] text-brand-sky transition-colors hover:text-white">Join us</a></nav></div><div class="mt-12 border-t border-white/15 pt-10"><div class="grid gap-6 md:grid-cols-[0.8fr_1.2fr] md:gap-12"><div><p class="text-[10px] font-semibold uppercase tracking-[0.3em] text-brand-cyan">Improvements</p><h2 class="mt-3 font-display text-[22px] leading-snug text-white">What should we improve?</h2><p class="mt-2 max-w-xs text-[15px] leading-relaxed text-white/60">A topic you want covered, an event idea, something on this site that could be better — tell us and it goes straight to elginstemsocietyofficial@gmail.com.</p></div><form class="space-y-3"><textarea rows="3" required="" placeholder="What should we improve?" class="w-full rounded-sm border border-white/20 bg-white/5 px-3 py-2.5 text-[15px] text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-brand-cyan"></textarea><div class="grid gap-3 sm:grid-cols-2"><div><label class="text-[10px] font-semibold uppercase tracking-[0.2em] text-brand-sky" for="suggestion-name">Name</label><input id="suggestion-name" class="mt-1.5 w-full rounded-sm border border-white/20 bg-white/5 px-3 py-2.5 text-[15px] text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-brand-cyan" value=""></div><div><label class="text-[10px] font-semibold uppercase tracking-[0.2em] text-brand-sky" for="suggestion-email">Email</label><input id="suggestion-email" type="email" class="mt-1.5 w-full rounded-sm border border-white/20 bg-white/5 px-3 py-2.5 text-[15px] text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-brand-cyan" value=""></div></div><button type="submit" class="inline-flex items-center gap-2 rounded-full bg-white/10 px-5 py-2.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-white transition-colors hover:bg-brand-cyan hover:text-white disabled:opacity-60"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send h-3.5 w-3.5"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>Send suggestion</button></form></div></div><div class="mt-10 flex flex-col gap-2 border-t border-white/15 pt-6 text-[11px] uppercase tracking-[0.18em] text-white/50 sm:flex-row sm:items-center sm:justify-between"><p>© 2026 Elgin STEM Society</p><p>6th to 12th grade · Meetings online on Google Meet</p></div></div></footer></div><div role="region" aria-label="Notifications (F8)" tabindex="-1" style="pointer-events: none;"><ol tabindex="-1" class="fixed top-0 z-[100] flex max-h-screen w-full flex-col-reverse p-4 sm:bottom-0 sm:right-0 sm:top-auto sm:flex-col md:max-w-[420px]"></ol></div></div>
+  
+
+</body></html>
